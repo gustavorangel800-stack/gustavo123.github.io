@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Informática do Zero ao Profissional</title>
+
+<style>
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f6f9;
+    text-align:center;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:40px 20px;
+}
+
+.container{
+    padding:40px 20px;
+}
+
+.box{
+    background:white;
+    max-width:400px;
+    margin:auto;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+h3{
+    color:#0d6efd;
+}
+
+button{
+    background:#198754;
+    color:white;
+    border:none;
+    padding:15px;
+    width:100%;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#146c43;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+footer{
+    margin-top:40px;
+    padding:20px;
+    background:#ddd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Informática do Zero ao Profissional</h1>
+<p>Aprenda do básico ao avançado</p>
+</header>
+
+<div class="container">
+<div class="box">
+
+<h2>O que você vai aprender:</h2>
+<p>
+✔ Windows<br>
+✔ Internet<br>
+✔ Word<br>
+✔ Excel<br>
+✔ PowerPoint
+</p>
+
+<h2>Investimento</h2>
+<h3>R$ 47,00</h3>
+
+<button onclick="mostrarPix()">Comprar via PIX</button>
+
+<div id="areaPix" style="display:none; margin-top:20px;">
+
+<p><strong>Chave PIX:</strong></p>
+<p id="chave">SUA-CHAVE-PIX-AQUI</p>
+
+<button onclick="copiarPix()">Copiar Chave PIX</button>
+
+<hr>
+
+<h3>Após pagar, preencha seus dados:</h3>
+
+<form>
+<input type="text" placeholder="Seu nome completo" required>
+<input type="email" placeholder="Seu e-mail" required>
+<button type="submit">Enviar Dados</button>
+</form>
+
+</div>
+
+</div>
+</div>
+
+<footer>
+© 2026 Informática do Zero ao Profissional
+</footer>
+
+<script>
+function mostrarPix(){
+document.getElementById("areaPix").style.display="block";
+}
+
+function copiarPix(){
+let chave = document.getElementById("chave").innerText;
+navigator.clipboard.writeText(chave);
+alert("Chave PIX copiada!");
+}
+</script>
+
+</body>
+</html>
